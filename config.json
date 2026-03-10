@@ -1,0 +1,21 @@
+{
+    "database_path": "data/traffic_data.db",
+    "default_intersection": "JKUAT Main Gate",
+    "default_algorithm": "dqn",
+    "default_steps": 1000,
+    "model_path": "models/dqn_model.h5",
+    "render_enabled": true,
+    "save_plots": true,
+    "plot_dir": "plots",
+    "memory_size": 2000,
+    "batch_size": 32,
+    "gamma": 0.95,
+    "epsilon": 1.0,
+    "epsilon_min": 0.01,
+    "epsilon_decay": 0.995,
+    "learning_rate": 0.001,
+    "api_port": 5000,
+    "backup_dir": "data/backups",
+    "export_dir": "data/exports",
+    "cleanup_days": 30
+}
